@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 검색 노출 차단 -->
+    <meta name="robots" content="noindex, nofollow, noimageindex" />
+    <title>도서관 소개 | 국립중앙도서관</title>
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="국립중앙도서관 소개 페이지입니다. 인사말, 사명과 비전, 연혁 등 도서관 소개 정보를 제공합니다."
+    />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="도서관 소개 | 국립중앙도서관" />
+    <meta
+      property="og:description"
+      content="국립중앙도서관 소개 페이지입니다. 인사말, 사명과 비전, 연혁 등을 제공합니다."
+    />
+    <link
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+      rel="stylesheet"
+    />
+    <!-- js -->
+    <script src="jquery-1.12.4.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <!-- slick -->
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="sub.css" />
+    <script src="sub.js"></script>
+    <script src="library.js"></script>
+  </head>
+  <!-- 본 웹사이트는 개인 포트폴리오 웹사이트로 제작되었으며 상업적 목적이 아닙니다.
+    사용된 일부 이미지는 별도의 출처가 있음을 밝혀드립니다. -->
+  <body>
+    <!-- 본문 바로가기 (스킵 내비게이션) -->
+    <div class="skip_nav">
+      <a href="#container">본문 바로가기</a>
+    </div>
+    <!-- wrap -->
+    <div class="wrap">
+      <!-- header -->
+      <header class="sub_header">
+        <div class="header_top">
+          <div class="inner">
+            <span class="blind">유틸영역</span>
+            <ul class="service_list">
+              <li><a href="javascript:void(0);">사서지원서비스</a></li>
+              <li><a href="javascript:void(0);">공공도서관지원서비스</a></li>
+            </ul>
+            <ul>
+              <li><a href="./home.html">home</a></li>
+              <li><a href="javascript:void(0);">로그인</a></li>
+              <li><a href="javascript:void(0);">회원가입</a></li>
+              <li><a href="javascript:void(0);">내서재</a></li>
+              <li class="lang_click">
+                <a href="javascript:void(0);">language</a>
+                <ul class="lang_group" style="display: none">
+                  <li>
+                    <a href="javascript:void(0);">korea</a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0);">english</a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0);">chinese</a>
+                  </li>
+                </ul>
+                <!-- language 선택 폼 -->
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- 헤더 상단 -->
+        <div class="overlayer" style="display: none"></div>
+        <div class="inner">
+          <div class="header_bottom">
+            <h1 class="h_logo">
+              <a href="./home.html" title="국립중앙도서관 메인페이지로 이동"
+                >문화체육관광부 국립중앙도서관</a
+              >
+            </h1>
+            <!-- 국립중앙도서관 로고 -->
+            <nav>
+              <span class="blind">pc 전체메뉴</span>
+              <ul class="gnb">
+                <li>
+                  <a href="javascript:void(0);">자료검색</a>
+                  <ul class="depth2" style="display: none">
+                    <li><a href="javascript:void(0);">소장자료</a></li>
+                    <li><a href="javascript:void(0);">새로들어온책</a></li>
+                    <li><a href="javascript:void(0);">대출순위베스트</a></li>
+                    <li><a href="javascript:void(0);">사서추천도서</a></li>
+                    <li><a href="javascript:void(0);">국가전자도서관</a></li>
+                    <li><a href="javascript:void(0);">자료신청안내</a></li>
+                    <li><a href="javascript:void(0);">비치희망도서</a></li>
+                  </ul>
+                  <!-- depth2 -->
+                </li>
+                <li>
+                  <a href="javascript:void(0);">디지털컬렉션</a>
+                  <ul class="depth2" style="display: none">
+                    <li><a href="javascript:void(0);">주제별컬렉션</a></li>
+                    <li>
+                      <a href="javascript:void(0);">대한민국 신문 아카이브</a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">해외 한국 관련 기록물</a>
+                    </li>
+                    <li><a href="javascript:void(0);">오아시스(OASIS)</a></li>
+                    <li>
+                      <a href="javascript:void(0);">책 읽어주는 도서관</a>
+                    </li>
+                    <li>
+                      <a href="javascript:void(0);">전시컬렉션(온라인전시)</a>
+                    </li>
+                    <li><a href="javascript:void(0);">세계의 도서관</a></li>
+                  </ul>
+                  <!-- depth2 -->
+                </li>
+                <li>
+                  <a href="javascript:void(0);">참여안내</a>
+                  <ul class="depth2" style="display: none">
+                    <li>
+                      <a href="javascript:void(0);">사서에게 물어보세요</a>
+                    </li>
+                    <li><a href="javascript:void(0);">저작권 이용허락</a></li>
+                    <li><a href="javascript:void(0);">책다모아(기증)</a></li>
+                    <li><a href="javascript:void(0);">연구정보서비스</a></li>
+                    <li><a href="javascript:void(0);">견학 및 예약</a></li>
+                    <li><a href="javascript:void(0);">사회봉사</a></li>
+                    <li><a href="javascript:void(0);">교육/문화프로그램</a></li>
+                    <li><a href="javascript:void(0);">메일링서비스</a></li>
+                  </ul>
+                  <!-- depth2 -->
+                </li>
+                <li>
+                  <a href="javascript:void(0);">도서관 이용</a>
+                  <ul class="depth2" style="display: none">
+                    <li>
+                      <a href="javascript:void(0);">집에서 이용하는 도서관</a>
+                    </li>
+                    <li><a href="javascript:void(0);">본관 자료실 안내</a></li>
+                    <li><a href="javascript:void(0);">디지털도서관 안내</a></li>
+                    <li><a href="javascript:void(0);">도서관 일정</a></li>
+                    <li><a href="javascript:void(0);">편의시설</a></li>
+                    <li><a href="javascript:void(0);">전시</a></li>
+                    <li><a href="javascript:void(0);">자주하는 질문</a></li>
+                    <li><a href="javascript:void(0);">오류신고</a></li>
+                    <li><a href="javascript:void(0);">분실물찾기</a></li>
+                  </ul>
+                  <!-- depth2 -->
+                </li>
+                <li>
+                  <a href="javascript:void(0);">도서관 소개</a>
+                  <ul class="depth2" style="display: none">
+                    <li><a href="./sub.html">국립중앙도서관</a></li>
+                    <li><a href="javascript:void(0);">소속도서관</a></li>
+                    <li><a href="javascript:void(0);">도서관 협력망</a></li>
+                    <li><a href="javascript:void(0);">도서관소식</a></li>
+                    <li><a href="javascript:void(0);">발간자료</a></li>
+                    <li><a href="javascript:void(0);">정보공개</a></li>
+                    <li><a href="javascript:void(0);">관내사이트 안내</a></li>
+                  </ul>
+                  <!-- depth2 -->
+                </li>
+              </ul>
+            </nav>
+            <!-- pc 상단 전체메뉴 영역 -->
+            <div class="hambuger_bar">
+              <a href="javascript:void(0);" title="클릭시 모바일메뉴 열림"
+                >모바일메뉴 열기</a
+              >
+            </div>
+            <!-- 모바일메뉴 열기 버튼 -->
+          </div>
+          <!-- 헤더 하단 -->
+        </div>
+        <!-- inner -->
+      </header>
+      <!-- //header -->
+
+      <!-- mobile gnb -->
+      <div class="momenu_wrap">
+        <div class="momenu_top">
+          <div class="m_logo">
+            <a href="./home.html" title="국립중앙도서관 메인페이지로 이동"
+              >문화체육관광부 국립중앙도서관</a
+            >
+          </div>
+          <!-- 국립중앙도서관 로고 -->
+          <a
+            href="javascript:void(0);"
+            class="mo_close"
+            title="클릭시 모바일메뉴 닫음"
+            >모바일메뉴 닫기</a
+          >
+          <!-- 모바일메뉴 닫기 버튼 -->
+        </div>
+        <div class="momenu_side">
+          <span class="blind">유틸영역</span>
+          <ul class="side_util">
+            <li><a href="javascript:void(0);">로그인</a></li>
+            <li><a href="javascript:void(0);">회원가입</a></li>
+            <li><a href="javascript:void(0);">내서재</a></li>
+            <li><a href="javascript:void(0);">사이트맵</a></li>
+          </ul>
+          <ul class="side_lang">
+            <li>
+              <a href="javascript:void(0);">korea</a>
+            </li>
+            <li>
+              <a href="javascript:void(0);">english</a>
+            </li>
+            <li>
+              <a href="javascript:void(0);">chinese</a>
+            </li>
+          </ul>
+        </div>
+        <!-- 모바일 메뉴 상단 영역 -->
+        <nav>
+          <span class="blind">mobile 전체메뉴</span>
+          <ul class="gnb">
+            <li>
+              <a class="on" href="javascript:void(0);">자료검색</a>
+              <ul class="depth2">
+                <li><a href="javascript:void(0);">소장자료</a></li>
+                <li><a href="javascript:void(0);">새로들어온책</a></li>
+                <li><a href="javascript:void(0);">대출순위베스트</a></li>
+                <li><a href="javascript:void(0);">사서추천도서</a></li>
+                <li><a href="javascript:void(0);">국가전자도서관</a></li>
+                <li><a href="javascript:void(0);">자료신청안내</a></li>
+                <li><a href="javascript:void(0);">비치희망도서</a></li>
+              </ul>
+              <!-- depth2 -->
+            </li>
+            <li>
+              <a href="javascript:void(0);">디지털컬렉션</a>
+              <ul class="depth2" style="display: none">
+                <li><a href="javascript:void(0);">주제별컬렉션</a></li>
+                <li>
+                  <a href="javascript:void(0);">대한민국 신문 아카이브</a>
+                </li>
+                <li><a href="javascript:void(0);">해외 한국 관련 기록물</a></li>
+                <li><a href="javascript:void(0);">오아시스(OASIS)</a></li>
+                <li><a href="javascript:void(0);">책 읽어주는 도서관</a></li>
+                <li>
+                  <a href="javascript:void(0);">전시컬렉션(온라인전시)</a>
+                </li>
+                <li><a href="javascript:void(0);">세계의 도서관</a></li>
+              </ul>
+              <!-- depth2 -->
+            </li>
+            <li>
+              <a href="javascript:void(0);">참여안내</a>
+              <ul class="depth2" style="display: none">
+                <li><a href="javascript:void(0);">사서에게 물어보세요</a></li>
+                <li><a href="javascript:void(0);">저작권 이용허락</a></li>
+                <li><a href="javascript:void(0);">책다모아(기증)</a></li>
+                <li><a href="javascript:void(0);">연구정보서비스</a></li>
+                <li><a href="javascript:void(0);">견학 및 예약</a></li>
+                <li><a href="javascript:void(0);">사회봉사</a></li>
+                <li><a href="javascript:void(0);">교육/문화프로그램</a></li>
+                <li><a href="javascript:void(0);">메일링서비스</a></li>
+              </ul>
+              <!-- depth2 -->
+            </li>
+            <li>
+              <a href="javascript:void(0);">도서관 이용</a>
+              <ul class="depth2" style="display: none">
+                <li>
+                  <a href="javascript:void(0);">집에서 이용하는 도서관</a>
+                </li>
+                <li><a href="javascript:void(0);">본관 자료실 안내</a></li>
+                <li><a href="javascript:void(0);">디지털도서관 안내</a></li>
+                <li><a href="javascript:void(0);">도서관 일정</a></li>
+                <li><a href="javascript:void(0);">편의시설</a></li>
+                <li><a href="javascript:void(0);">전시</a></li>
+                <li><a href="javascript:void(0);">자주하는 질문</a></li>
+                <li><a href="javascript:void(0);">오류신고</a></li>
+                <li><a href="javascript:void(0);">분실물찾기</a></li>
+              </ul>
+              <!-- depth2 -->
+            </li>
+            <li>
+              <a href="javascript:void(0);">도서관 소개</a>
+              <ul class="depth2" style="display: none">
+                <li><a href="./sub.html">국립중앙도서관</a></li>
+                <li><a href="javascript:void(0);">소속도서관</a></li>
+                <li><a href="javascript:void(0);">도서관 협력망</a></li>
+                <li><a href="javascript:void(0);">도서관소식</a></li>
+                <li><a href="javascript:void(0);">발간자료</a></li>
+                <li><a href="javascript:void(0);">정보공개</a></li>
+                <li><a href="javascript:void(0);">관내사이트 안내</a></li>
+              </ul>
+              <!-- depth2 -->
+            </li>
+          </ul>
+        </nav>
+        <!-- 모바일 메뉴 하단 영역 -->
+      </div>
+      <!-- //mobile gnb -->
+      <div class="dim" style="display: none"></div>
+
+      <!-- container -->
+      <div id="container">
+        <!-- 서브 비주얼 영역 -->
+        <section class="visual">
+          <h2>국립중앙도서관 소개</h2>
+        </section>
+        <!-- //서브 비주얼 영역 -->
+
+        <div class="contents">
+          <nav class="mo_content_depth2">
+            <a href="javascript:void(0);">국립중앙도서관</a>
+            <ul>
+              <li><a href="javascript:void(0);" class="active">인사말</a></li>
+              <li><a href="javascript:void(0);">사명과 비전</a></li>
+              <li><a href="javascript:void(0);">연혁</a></li>
+              <li><a href="javascript:void(0);">조직·기구</a></li>
+              <li><a href="javascript:void(0);">슬로건·로고·도서관체</a></li>
+              <li><a href="javascript:void(0);">도서관 사진</a></li>
+              <li><a href="javascript:void(0);">도서관 업무</a></li>
+              <li><a href="javascript:void(0);">찾아오시는 길</a></li>
+              <li><a href="javascript:void(0);">건물 안내도</a></li>
+              <li><a href="javascript:void(0);">주차안내</a></li>
+            </ul>
+          </nav>
+          <!-- mo_side_depth2 모바일 전용 메뉴 -->
+          <nav class="pc_content_depth2">
+            <h2>도서관 소개</h2>
+            <ul>
+              <li class="sub">
+                <a class="click" href="javascript:void(0);">국립중앙도서관</a>
+                <ul class="depth3">
+                  <li>
+                    <a href="javascript:void(0);" class="active">인사말</a>
+                  </li>
+                  <li><a href="javascript:void(0);">사명과 비전</a></li>
+                  <li><a href="javascript:void(0);">연혁</a></li>
+                  <li><a href="javascript:void(0);">조직·기구</a></li>
+                  <li>
+                    <a href="javascript:void(0);">슬로건·로고·도서관체</a>
+                  </li>
+                  <li><a href="javascript:void(0);">도서관 사진</a></li>
+                  <li><a href="javascript:void(0);">도서관 업무</a></li>
+                  <li><a href="javascript:void(0);">찾아오시는 길</a></li>
+                  <li><a href="javascript:void(0);">건물 안내도</a></li>
+                  <li><a href="javascript:void(0);">주차안내</a></li>
+                </ul>
+                <!-- depth3 -->
+              </li>
+              <li class="sub">
+                <a href="javascript:void(0);">소속도서관</a>
+                <ul class="depth3" style="display: none">
+                  <li>
+                    <a href="javascript:void(0);">국립어린이청소년도서관</a>
+                  </li>
+                  <li><a href="javascript:void(0);">국립세종도서관</a></li>
+                </ul>
+              </li>
+              <li><a href="javascript:void(0);">도서관 소식</a></li>
+              <li><a href="javascript:void(0);">발간자료</a></li>
+              <li><a href="javascript:void(0);">정보공개</a></li>
+              <li><a href="javascript:void(0);">관내사이트 안내</a></li>
+            </ul>
+          </nav>
+          <!-- pc_content_depth2 -->
+          <section class="content">
+            <div class="con_title">
+              <h2>인사말</h2>
+              <div class="content_side">
+                <ul class="breadcrumb clear">
+                  <li><a href="./home.html" title="home">home</a></li>
+                  <li><a href="javascript:void(0);">도서관 소개</a></li>
+                  <li><a href="javascript:void(0);">국립중앙도서관</a></li>
+                  <li><a href="javascript:void(0);">인사말</a></li>
+                </ul>
+                <!-- 현재위치 표시 -->
+                <a
+                  class="print"
+                  href="javascript:void(0);"
+                  title="프린트하기"
+                ></a>
+              </div>
+              <!-- content_side -->
+            </div>
+            <div class="greeting_wrap">
+              <div class="greeting_top">
+                <p class="hello">
+                  <span class="col">안녕하십니까?</span>
+                  <span><strong>국립중앙도서관장 서혜란</strong>입니다.</span>
+                </p>
+                <p>국립중앙도서관에 오신 것을 환영합니다.</p>
+                <p>
+                  <strong class="col"
+                    >창조적 지식문화 강국을 선도하는 '국가대표 도서관'</strong
+                  >
+                  으로서 역할을 충실히 수행하겠습니다.
+                </p>
+              </div>
+              <p class="txt">
+                국립중앙도서관은 <strong>국가 지식 정보 자원의 보고</strong>로서
+                1945년 개관한 이래, 국내에서 발행된 출판물과 각종 지식 정보를
+                망라적으로 수집 · 보존하고 이를 체계적으로 정리하여 국민에게
+                제공하고 있습니다.
+              </p>
+              <p class="txt">
+                또한 변화하는 시대에 맞춰 종이 매체에서 온라인 자료에 이르기까지
+                풍부한 장서를 구축하고 있으며, 다양한 국민의 수요에 맞춰 누구나
+                손쉽게 자료를 이용할 수 있도록
+                <strong>지식문화유산 이용 서비스의 고도화 실현</strong>을 위해
+                노력하고 있습니다.
+              </p>
+              <p class="txt">
+                21세기 지식 정보화 시대를 맞아 도서관은 국민 누구나 유용한 지식
+                정보를 편리하게 이용할 수 있는 핵심기관으로서 더 많은 변화를
+                요구받고 있습니다.
+              </p>
+              <p class="txt">
+                국립중앙도서관은
+                <strong>'지식 정보가 국가 발전의 중요한 자원'</strong>이라는
+                신념을 가지고 개개인의 창의성으로 이루어 낸 지적 성취가 오늘날의
+                첨단지식 정보와 어우러져 '살아 있는 정보'로 활용되도록 더욱더
+                노력하겠습니다.
+              </p>
+              <p class="txt">
+                아울러 한국도서관의 국제적 위상을 높이고
+                <strong>국내외 도서관과의 지속적인 지원 · 협력을 확대</strong
+                >하여 명실상부한 세계적 수준의 도서관으로 거듭나겠습니다.
+              </p>
+              <p class="txt">여러분의 많은 관심과 지원을 부탁드립니다.</p>
+              <p class="sign">
+                국립중앙도서관장
+                <strong>서혜란</strong>
+              </p>
+            </div>
+            <!-- greeting -->
+            <div class="survey">
+              <div class="charge">
+                <dl>
+                  <dt>담당부서</dt>
+                  <dd>운영지원과</dd>
+                </dl>
+                <dl>
+                  <dt>담당자</dt>
+                  <dd>홍길동</dd>
+                </dl>
+                <dl>
+                  <dt>문의전화</dt>
+                  <dd>02-590-0500</dd>
+                </dl>
+              </div>
+              <!-- charge -->
+              <div class="survey_form">
+                <p>이 페이지에서 제공하는 정보에 대해 만족하십니까?</p>
+                <form>
+                  <fieldset>
+                    <ul class="clear">
+                      <li>
+                        <input id="po1" type="radio" name="score" />
+                        <label for="po1">매우만족</label>
+                      </li>
+                      <li>
+                        <input id="po2" type="radio" name="score" />
+                        <label for="po2">만족</label>
+                      </li>
+                      <li>
+                        <input id="po3" type="radio" name="score" />
+                        <label for="po3">보통</label>
+                      </li>
+                      <li>
+                        <input id="po4" type="radio" name="score" />
+                        <label for="po4">불만족</label>
+                      </li>
+                      <li>
+                        <input id="po5" type="radio" name="score" />
+                        <label for="po5">매우불만족</label>
+                      </li>
+                    </ul>
+                    <div class="comment">
+                      <input
+                        type="text"
+                        name="comment"
+                        id="comment"
+                        title="소중한 의견을 남겨주세요"
+                      />
+                      <label for="comment" class="blind"
+                        >소중한 의견을 남겨주세요</label
+                      >
+                      <span>
+                        <a href="javascript:void(0);">의견등록</a>
+                      </span>
+                    </div>
+                  </fieldset>
+                </form>
+              </div>
+              <!-- servey_form -->
+            </div>
+            <!-- servey -->
+          </section>
+        </div>
+      </div>
+      <!-- //container -->
+
+      <!-- footer -->
+      <footer>
+        <div class="footer_utill">
+          <div class="inner">
+            <ul class="utill_list clear">
+              <li class="tab_blind">
+                <a href="javascript:void(0);">원격헬프데스크</a>
+              </li>
+              <li class="tab_blind">
+                <a href="javascript:void(0);">국민신문고</a>
+              </li>
+              <li>
+                <a href="javascript:void(0);">클린신고센터</a>
+              </li>
+              <li>
+                <a href="javascript:void(0);">찾아오시는 길</a>
+              </li>
+              <li class="mo_blind">
+                <a href="javascript:void(0);">사이트맵</a>
+              </li>
+              <li>
+                <a href="javascript:void(0);">누리집이용가이드</a>
+              </li>
+              <li class="mo_blind">
+                <a href="javascript:void(0);">뷰어프로그램 안내</a>
+              </li>
+            </ul>
+            <!-- 안내 영역 -->
+            <ul class="sns_list clear">
+              <li>
+                <a
+                  href="javascript:void(0);"
+                  title="국립중앙도서관 인스타그램 새창 열림"
+                >
+                  <span class="blind">국립중앙도서관 인스타그램</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0);"
+                  title="국립중앙도서관 네이버블로그 새창 열림"
+                >
+                  <span class="blind">국립중앙도서관 네이버블로그</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0);"
+                  title="국립중앙도서관 페이스북 새창 열림"
+                >
+                  <span class="blind">국립중앙도서관 페이스북</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0);"
+                  title="국립중앙도서관 트위터 새창 열림"
+                >
+                  <span class="blind">국립중앙도서관 트위터</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="javascript:void(0);"
+                  title="국립중앙도서관 유투브 새창 열림"
+                >
+                  <span class="blind">국립중앙도서관 유투브</span>
+                </a>
+              </li>
+            </ul>
+            <!-- sns 영역 -->
+          </div>
+          <!-- inner -->
+        </div>
+        <!-- footer_utill -->
+        <div class="footer_bottom">
+          <div class="inner">
+            <div class="f_logo">
+              <a href="./home.html" title="국립중앙도서관 메인페이지로 이동"
+                >문화체육관광부 국립중앙도서관</a
+              >
+            </div>
+            <!-- 국립중앙도서관 로고 -->
+            <div class="footer_info">
+              <ul class="policy_list clear">
+                <li>
+                  <a href="javascript:void(0);">개인정보처리방침</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국립중앙도서관 윤리강령</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">도서관법령</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">이용봉사현장</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">사전정보공개</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">저작권정책</a>
+                </li>
+              </ul>
+              <!-- 정책, 법령 -->
+              <address>
+                (우)06579 서울특별시 서초구 반포대로 201(반포동) /
+                <span>문의전화 02-590-0500</span> /
+                <span>팩스번호 02-590-0530</span>
+              </address>
+              <p>
+                Copyright&copy; National Library of Korea. All rights reserved.
+              </p>
+              <!-- 국립중앙도서관 정보 -->
+            </div>
+            <!-- footer_info -->
+            <div class="footer_relate">
+              <a href="javascript:void(0);">유관 사이트</a>
+              <ul class="relate_list">
+                <li>
+                  <a href="javascript:void(0);">국립어린이청소년도서관</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국립세종도서관</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국립장애인도서관</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">공공데이터포털</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국민권익위원회</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">정부24</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">문화체육관광부</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">한국언론진흥재단</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">외규장각 의궤</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국회도서관</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">도서관정보정책위원회</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">법원도서관</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">간행윤리위원회</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">한국도서관협회</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">한국문학예술저작권협회</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">국가도서관계통계시스템</a>
+                </li>
+                <li>
+                  <a href="javascript:void(0);">(사)공공도서관협의회</a>
+                </li>
+              </ul>
+              <!-- 유관 사이트 -->
+            </div>
+            <!-- footer_relate-->
+          </div>
+          <!-- footer_bottom inner -->
+        </div>
+        <!-- footer_bottom -->
+      </footer>
+      <!-- //footer -->
+    </div>
+    <!-- //wrap -->
+  </body>
+</html>
